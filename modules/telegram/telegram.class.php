@@ -236,7 +236,7 @@ class telegram extends module {
             } else {
                 $path = ROOT . 'cms/debmes';
             }
-            $filename=$path.'/'.date('Y-m-d').'_telegram.log';
+            $filename=$path.'/'.date('Y-m-d').'/telegram.log';
             if (!file_exists($filename))
             {
                 echo "Empty log...";
